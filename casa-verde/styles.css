@@ -1,0 +1,106 @@
+/* Casa Verde — design system variables and layout */
+:root{
+  --bg:#0B0B0D; /* deep near-black */
+  --bg-secondary:#141416; /* charcoal */
+  --accent-start:#0F5132; --accent-end:#C77B45; /* gradient */
+  --glass:#ffffff1a; /* 10% white */
+  --glass-border:rgba(255,255,255,0.12);
+  --text:#F5F5F3; --muted:#A0A0A5;
+  --radius:12px;
+  --container:1200px;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+.container{max-width:var(--container);margin:0 auto;padding:0 20px}
+.section{padding:100px 0;min-height:60vh}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:40}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0;transition:all .28s ease}
+.brand{font-family:'Space Grotesk',sans-serif;font-weight:700;letter-spacing:1px;color:var(--text);text-decoration:none;font-size:1.1rem}
+.nav-links{display:flex;gap:18px;list-style:none;margin:0;padding:0}
+.nav-links a{color:var(--muted);text-decoration:none;font-weight:500}
+.nav-ctas{display:flex;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:10px 16px;border-radius:10px;border:1px solid transparent;text-decoration:none;color:var(--text);transition:transform .18s ease,box-shadow .18s ease}
+.btn:hover{transform:scale(1.02)}
+.btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+.btn-primary{background:linear-gradient(90deg,var(--accent-start),var(--accent-end));box-shadow:0 6px 18px rgba(12,40,30,0.25);color:var(--text);border:0}
+.btn-glass{background:var(--glass);backdrop-filter:blur(20px);border:1px solid var(--glass-border);color:var(--text)}
+.large{padding:14px 20px;border-radius:14px}
+
+/* Hero */
+.hero{position:relative;overflow:hidden}
+.hero-media{position:absolute;inset:0}
+.hero-svg{width:100%;height:100%;display:block}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,13,0.3),rgba(20,20,22,0.65))}
+.hero-content{position:relative;padding:160px 20px 80px;max-width:900px}
+.eyebrow{font-size:.9rem;color:var(--muted);letter-spacing:1px;text-transform:uppercase;margin:0 0 12px}
+.hero-title{font-family:'Space Grotesk',sans-serif;font-size:64px;line-height:1;margin:0 0 12px}
+.hero-sub{color:var(--muted);font-size:1.05rem;margin:0 0 24px}
+.hero-actions{display:flex;gap:12px}
+.hero-meta{margin-top:18px;color:var(--muted);display:flex;gap:10px;align-items:center}
+.meta-pill{color:var(--muted);text-decoration:none}
+
+/* Glass panels */
+.glass{background:var(--glass);backdrop-filter:blur(20px);border:1px solid var(--glass-border);padding:22px;border-radius:var(--radius)}
+.lead{color:var(--text);font-size:1.05rem}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 420px;gap:36px;align-items:center}
+.about-photo img{width:100%;height:auto;border-radius:10px;display:block}
+
+/* Tabs & Menu */
+.tabs{display:flex;gap:10px;margin:28px 0 20px}
+.tab{background:transparent;border:0;color:var(--muted);padding:8px 12px;border-radius:8px;cursor:pointer;position:relative}
+.tab.active{color:var(--text);}
+.tab.active::after{content:'';position:absolute;left:8px;right:8px;bottom:-8px;height:3px;background:linear-gradient(90deg,var(--accent-start),var(--accent-end));border-radius:3px;transition:all .28s}
+.menu-grid{display:block}
+.menu-panel{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.menu-card{display:flex;justify-content:space-between;align-items:flex-start;padding:18px}
+.card-left h3{margin:0 0 6px;font-family:'Space Grotesk',sans-serif}
+.desc{color:var(--muted);margin:0}
+.price{font-weight:700}
+.tag{display:inline-block;padding:6px 8px;border-radius:6px;border:1px solid rgba(255,255,255,0.06);color:var(--muted);font-size:.85rem}
+.hidden{display:none}
+
+/* Hours & Map */
+.hours-grid{display:grid;grid-template-columns:420px 1fr;gap:20px;align-items:start}
+.hours-list{list-style:none;padding:0;margin:0}
+.hours-list li{display:flex;justify-content:space-between;padding:6px 0;color:var(--muted)}
+.open-now{font-weight:700}
+.map-panel iframe{width:100%;height:320px;border:0;border-radius:8px}
+
+/* Reservation form */
+.reserve-grid{display:grid;grid-template-columns:1fr 420px;gap:24px}
+.field{position:relative;display:block}
+.field input{background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,0.06);padding:14px 10px;color:var(--text);width:100%;outline:0}
+.field .label{position:absolute;left:10px;top:10px;font-size:.85rem;color:var(--muted);transform-origin:left top;transition:transform .18s ease,font-size .18s}
+.field input:focus + .label,.field input:not(:placeholder-shown) + .label{transform:translateY(-22px) scale(.88);font-size:.78rem}
+.form-actions{display:flex;gap:12px;align-items:center}
+.btn-gradient{background:linear-gradient(90deg,var(--accent-start),var(--accent-end));border:0;color:var(--text);padding:12px 18px;border-radius:10px}
+.form-confirmation{color:var(--accent-end);margin-left:12px}
+
+/* Testimonials */
+.test-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.test-card{padding:20px}
+
+/* Footer */
+.site-footer{border-top:1px solid rgba(255,255,255,0.04);padding:28px 0;margin-top:40px}
+.footer-inner{display:flex;justify-content:space-between;align-items:center}
+.footer-left .brand{font-weight:700}
+.footer-right .social{display:flex;gap:12px}
+.footer-bottom{padding-top:14px;color:var(--muted)}
+
+/* Utility & animations */
+.reveal-scroll{opacity:0;transform:translateY(12px);transition:opacity .55s ease,transform .55s ease}
+.reveal-scroll.is-visible{opacity:1;transform:none}
+.skip-link{position:absolute;left:-9999px}
+
+/* Responsive */
+@media (max-width:900px){
+  .about-grid,.reserve-grid,.hours-grid{grid-template-columns:1fr}
+  .hero-title{font-size:36px}
+  .section{padding:60px 0}
+  .nav-links{display:none}
+}

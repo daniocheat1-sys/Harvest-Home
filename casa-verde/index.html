@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Casa Verde — Modern Mediterranean, Made By Hand</title>
+  <meta name="description" content="Casa Verde — Modern Mediterranean cuisine with Nigerian-inspired chef specials. Reserve via WhatsApp." />
+
+  <!-- Fonts (swap for performance) -->
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-dark">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <nav class="nav container" role="navigation" aria-label="Primary">
+      <div class="nav-left">
+        <a href="#hero" class="brand" aria-label="Casa Verde home">Casa Verde</a>
+      </div>
+      <div class="nav-right">
+        <ul class="nav-links" role="menubar">
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#hours">Hours</a></li>
+          <li><a href="#reserve">Reserve</a></li>
+        </ul>
+        <div class="nav-ctas">
+          <a class="btn btn-ghost" href="#menu">View Menu</a>
+          <a class="btn btn-primary" id="whatsapp-cta" href="https://wa.me/2348031234567?text=Hello%20Casa%20Verde%2C%20I%27d%20like%20to%20reserve%20a%20table.%20Date%3A%20%5Bdate%5D%20Time%3A%20%5Btime%5D%20Party%20size%3A%20%5Bsize%5D" aria-label="Reserve via WhatsApp">Reserve via WhatsApp</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="site-main">
+
+    <!-- HERO -->
+    <section id="hero" class="hero section reveal-scroll">
+      <div class="hero-media">
+        <!-- Optional looping video (commented out to keep bundle light) -->
+        <!--
+        <video autoplay muted loop playsinline class="hero-video">
+          <source src="media/hero.mp4" type="video/mp4">
+        </video>
+        -->
+
+        <!-- Lightweight SVG fallback / hero art -->
+        <svg class="hero-svg" viewBox="0 0 1600 700" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+          <defs>
+            <linearGradient id="g" x1="0" x2="1">
+              <stop offset="0%" stop-color="#0F5132" stop-opacity="1" />
+              <stop offset="100%" stop-color="#C77B45" stop-opacity="1" />
+            </linearGradient>
+            <filter id="blur" x="-20%" y="-20%" width="140%" height="140%">
+              <feGaussianBlur stdDeviation="30" />
+            </filter>
+          </defs>
+          <rect width="100%" height="100%" fill="#0B0B0D" />
+          <g filter="url(#blur)" opacity="0.16">
+            <circle cx="300" cy="200" r="220" fill="url(#g)" />
+            <circle cx="1200" cy="450" r="300" fill="#0F5132" />
+          </g>
+          <!-- stylized dish outline -->
+          <g transform="translate(350,90) scale(0.9)" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="2">
+            <ellipse cx="520" cy="280" rx="360" ry="120"></ellipse>
+            <path d="M400 120c80-80 260-80 340 0" stroke-linecap="round"></path>
+            <path d="M480 200c40-40 120-40 160 0" stroke-linecap="round"></path>
+          </g>
+        </svg>
+
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="hero-content container">
+        <p class="eyebrow">New in Victoria Island • Open on Public Holidays</p>
+        <h1 class="hero-title">Casa Verde</h1>
+        <p class="hero-sub">Modern Mediterranean, Made By Hand</p>
+
+        <div class="hero-actions">
+          <a class="btn btn-glass large" href="https://wa.me/2348031234567?text=Hello%20Casa%20Verde%2C%20I%27d%20like%20to%20reserve%20a%20table.%20Date%3A%20%5Bdate%5D%20Time%3A%20%5Btime%5D%20Party%20size%3A%20%5Bsize%5D">Reserve a Table</a>
+          <a class="btn btn-ghost large" href="#menu">View Menu</a>
+        </div>
+
+        <div class="hero-meta">
+          <a class="meta-pill" href="tel:+2348031234567" aria-label="Call Casa Verde">+234 803 123 4567</a>
+          <span class="meta-dot">•</span>
+          <a class="meta-pill" href="#hours">Victoria Island, Lagos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT / STORY -->
+    <section id="about" class="about section container reveal-scroll">
+      <div class="about-grid">
+        <div class="about-text glass">
+          <h2>Our Story</h2>
+          <p class="lead">Casa Verde grew from a simple belief: Mediterranean tradition and Nigerian vibrancy make a powerful dish together. Our chef blends coastal Italian technique with West African ingredients for a menu that's recognizably Mediterranean but tuned for Lagos.</p>
+          <p>Small plates, shared moments, and an emphasis on local produce — hand-stretched breads, bright herb oils, and a dash of suya spice on select specials.</p>
+        </div>
+        <figure class="about-photo">
+          <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='600'><rect width='100%' height='100%' fill='%23141416'/><text x='50%' y='50%' fill='%23A0A0A5' font-family='Inter, sans-serif' font-size='20' text-anchor='middle'>Interior / Chef photo placeholder</text></svg>" alt="Chef preparing a dish" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu" class="menu section container reveal-scroll">
+      <header class="section-head">
+        <h2>Menu</h2>
+        <p class="muted">Modern Mediterranean plates — shareable by design. Prices in Naira (₦).</p>
+      </header>
+
+      <div class="tabs" role="tablist" aria-label="Menu categories">
+        <button class="tab active" data-target="starters" role="tab" aria-selected="true">Starters</button>
+        <button class="tab" data-target="mains" role="tab">Mains</button>
+        <button class="tab" data-target="desserts" role="tab">Desserts</button>
+        <button class="tab" data-target="drinks" role="tab">Drinks</button>
+        <button class="tab" data-target="fusion" role="tab">Chef's Nigerian Fusion Specials</button>
+      </div>
+
+      <div class="menu-grid">
+        <!-- Starters -->
+        <div class="menu-panel" id="starters">
+          <article class="menu-card glass">
+            <div class="card-left">
+              <h3>Rosemary Focaccia</h3>
+              <p class="desc">Warm, wood-fired focaccia with sea salt & herb oil.</p>
+            </div>
+            <div class="card-right">
+              <div class="price">₦1,800</div>
+              <div class="tags">
+                <span class="tag" title="Vegetarian">V</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card glass">
+            <div class="card-left">
+              <h3>Calamari alla Griglia</h3>
+              <p class="desc">Grilled calamari, lemon gremolata.</p>
+            </div>
+            <div class="card-right">
+              <div class="price">₦3,500</div>
+              <div class="tags"><span class="tag">GF</span></div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Mains -->
+        <div class="menu-panel hidden" id="mains">
+          <article class="menu-card glass">
+            <div class="card-left"><h3>Tagliatelle al Pesto</h3><p class="desc">House basil pesto, toasted cashews.</p></div>
+            <div class="card-right"><div class="price">₦4,200</div><div class="tags"><span class="tag">V</span></div></div>
+          </article>
+
+          <article class="menu-card glass">
+            <div class="card-left"><h3>Grilled Bronzino</h3><p class="desc">Whole fish, citrus-herb butter.</p></div>
+            <div class="card-right"><div class="price">₦6,800</div><div class="tags"><span class="tag">GF</span></div></div>
+          </article>
+        </div>
+
+        <!-- Desserts -->
+        <div class="menu-panel hidden" id="desserts">
+          <article class="menu-card glass">
+            <div class="card-left"><h3>Pistachio Basbousa</h3><p class="desc">Semolina cake, orange blossom syrup.</p></div>
+            <div class="card-right"><div class="price">₦2,200</div><div class="tags"><span class="tag">V</span></div></div>
+          </article>
+        </div>
+
+        <!-- Drinks -->
+        <div class="menu-panel hidden" id="drinks">
+          <article class="menu-card glass">
+            <div class="card-left"><h3>Negroni Verde</h3><p class="desc">House bitter, green vermouth.</p></div>
+            <div class="card-right"><div class="price">₦2,800</div><div class="tags"></div></div>
+          </article>
+        </div>
+
+        <!-- Fusion Specials -->
+        <div class="menu-panel hidden" id="fusion">
+          <article class="menu-card glass">
+            <div class="card-left"><h3>Jollof Risotto</h3><p class="desc">Creamy risotto with jollof spice base & grilled prawns.</p></div>
+            <div class="card-right"><div class="price">₦5,000</div><div class="tags"><span class="tag">GF</span></div></div>
+          </article>
+
+          <article class="menu-card glass">
+            <div class="card-left"><h3>Plantain Bruschetta</h3><p class="desc">Charred plantain, ricotta, suya-spiced crumble.</p></div>
+            <div class="card-right"><div class="price">₦2,700</div><div class="tags"><span class="tag">V</span></div></div>
+          </article>
+
+          <article class="menu-card glass">
+            <div class="card-left"><h3>Suya-Style Lamb Ragu</h3><p class="desc">Slow-cooked lamb with suya spice, served over hand-cut pasta.</p></div>
+            <div class="card-right"><div class="price">₦6,200</div><div class="tags"></div></div>
+          </article>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- HOURS & LOCATION -->
+    <section id="hours" class="hours section container reveal-scroll">
+      <div class="hours-grid">
+        <div class="glass hours-panel">
+          <h2>Hours</h2>
+          <ul class="hours-list" id="hours-list">
+            <li><span>Mon</span><span>11:30 — 22:00</span></li>
+            <li><span>Tue</span><span>11:30 — 22:00</span></li>
+            <li><span>Wed</span><span>11:30 — 22:00</span></li>
+            <li><span>Thu</span><span>11:30 — 23:00</span></li>
+            <li><span>Fri</span><span>11:30 — 23:30</span></li>
+            <li><span>Sat</span><span>12:00 — 23:30</span></li>
+            <li><span>Sun</span><span>12:00 — 21:30</span></li>
+          </ul>
+
+          <div class="status-row">
+            <span class="open-now" id="open-now">Checking...</span>
+            <label class="holiday-toggle"><input type="checkbox" id="holiday-toggle" checked> Open on Public Holidays</label>
+          </div>
+
+          <div class="location-row">
+            <address>12A Ologun Agbaje St, Victoria Island, Lagos</address>
+            <div class="small-ctas">
+              <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=12A+Ologun+Agbaje+St+Victoria+Island+Lagos" target="_blank" rel="noopener">Get Directions</a>
+              <a class="btn btn-ghost" href="tel:+2348031234567">Call</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="map glass map-panel">
+          <!-- Google Maps embed styled to dark mode via parameters where supported -->
+          <iframe title="Casa Verde location" src="https://www.google.com/maps?q=12A+Ologun+Agbaje+St+Victoria+Island+Lagos&output=embed" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESERVATION -->
+    <section id="reserve" class="reserve section container reveal-scroll">
+      <div class="reserve-grid">
+        <div class="reserve-left glass">
+          <h2>Reserve a table</h2>
+          <p class="muted">Primary booking via WhatsApp (fastest). Use the form below as a backup — we'll confirm by call or message.</p>
+
+          <div class="reserve-actions">
+            <a class="btn btn-glass large full" id="whatsapp-primary" href="https://wa.me/2348031234567?text=Hello%20Casa%20Verde%2C%20I%27d%20like%20to%20reserve%20a%20table.%20Date%3A%20%5Bdate%5D%20Time%3A%20%5Btime%5D%20Party%20size%3A%20%5Bsize%5D">Reserve via WhatsApp</a>
+            <a class="btn btn-ghost large full" href="tel:+2348031234567">Dial to Call</a>
+          </div>
+        </div>
+
+        <form id="reserve-form" class="reserve-form glass" autocomplete="off">
+          <div class="form-row">
+            <label class="field">
+              <input name="name" id="r-name" required>
+              <span class="label">Name</span>
+            </label>
+            <label class="field">
+              <input name="phone" id="r-phone" required>
+              <span class="label">Phone</span>
+            </label>
+          </div>
+          <div class="form-row">
+            <label class="field">
+              <input name="date" id="r-date" type="date" required>
+              <span class="label">Date</span>
+            </label>
+            <label class="field">
+              <input name="time" id="r-time" type="time" required>
+              <span class="label">Time</span>
+            </label>
+          </div>
+          <div class="form-row">
+            <label class="field full">
+              <input name="party" id="r-party" type="number" min="1" max="20" required>
+              <span class="label">Party size</span>
+            </label>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-gradient">Request Reservation</button>
+            <div class="form-confirmation" id="form-confirmation" aria-live="polite"></div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="testimonials section container reveal-scroll">
+      <h2>What guests say</h2>
+      <div class="test-grid">
+        <blockquote class="glass test-card">
+          <p>Exceptional flavours — the Jollof Risotto is a revelation. Perfect for a date night.</p>
+          <footer>— Ada O., Lagos</footer>
+        </blockquote>
+
+        <blockquote class="glass test-card">
+          <p>Minimal, sophisticated space and lovely service. Great cocktails.</p>
+          <footer>— Michael A., Victoria Island</footer>
+        </blockquote>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <a class="brand small">Casa Verde</a>
+        <p class="muted">12A Ologun Agbaje St, Victoria Island, Lagos • <a href="tel:+2348031234567">+234 803 123 4567</a></p>
+      </div>
+      <div class="footer-right">
+        <nav class="social" aria-label="Social links">
+          <a href="https://instagram.com/casaverde" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="12" cy="12" r="3"/><circle cx="18.5" cy="5.5" r="0.5"/></svg></a>
+          <a href="https://x.com/casaverde" target="_blank" rel="noopener" aria-label="X"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M23 3.5s-1 1-2 1c1 1 1 2 1 2s-1-1-2-1c-2 1-4 3-5 4-1 1-2 2-4 3-2 1-4 1-6 1"/></svg></a>
+          <a href="https://wa.me/2348031234567" aria-label="WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 11.5a8.5 8.5 0 1 1-15.3-5.7L3 21l7.3-1.9A8.5 8.5 0 0 1 21 11.5z"/></svg></a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <small>© <span id="year"></span> Casa Verde — All rights reserved.</small>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
