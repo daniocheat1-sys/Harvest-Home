@@ -1,30 +1,51 @@
-# Harvest & Home
+# Gospel Amplifiers TV 🎬✨
 
-A single-page, farm-to-table landing site for Harvest & Home, a small organic farm selling weekly produce boxes. The page introduces the farm, tells its story, showcases its four core crops (yam, carrots, tomatoes, potatoes), builds trust with customer testimonials, and collects newsletter signups — with a working "Add to Box" cart experience along the way.
+An anointed Christian movie streaming platform and spiritual warfare media hub built with React 19, Vite, Tailwind CSS, and Lucide Icons.
 
-## Tech stack
+## 🚀 Getting Started
 
-- Plain HTML5 (semantic markup), CSS3 (Grid/Flexbox, custom properties, scroll-triggered reveal animations), and vanilla JavaScript — no framework or build step required.
-- Google Fonts: Playfair Display (headings) and Lato (body).
-- Netlify Forms for the newsletter signup (serverless, no backend code).
+### Prerequisites
+- Node.js 18+ or 20+
+- npm or yarn
 
-## Running locally
-
-Open `index.html` directly in a browser, or serve it with the Netlify CLI to emulate Netlify Forms locally:
+### Installation & Local Development
 
 ```bash
-netlify dev --port 8889
+# Clone repository
+git clone https://github.com/<your-username>/<your-repo-name>.git
+cd <your-repo-name>
+
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
 ```
 
-Then visit `http://localhost:8889`.
+### Production Build
 
-## Project structure
+```bash
+# Build for production
+npm run build
 
-- `index.html` — all page content and sections
-- `styles.css` — design tokens, layout, and animations
-- `script.js` — mobile nav, scroll reveals, cart drawer, newsletter AJAX submission
-- `netlify.toml` — publish directory configuration
+# Preview production build locally
+npm run preview
+```
 
-## Deployment
+The compiled static output will be located in the `dist/` directory.
 
-Deploys as a static site on Netlify. No build command is required since there is no build step — the publish directory is the project root.
+---
+
+## 🌐 Deploying to GitHub Pages
+
+This repository is pre-configured for the GitHub ecosystem to avoid blank/white screen issues:
+
+1. **Relative Base Path**: Configured with `base: './'` in `vite.config.ts` so asset paths resolve properly regardless of your repository name or subpath.
+2. **Automated Deployment**: A GitHub Actions workflow is included at `.github/workflows/deploy.yml`.
+
+### Enable GitHub Pages in your Repository:
+1. Go to your GitHub repository on [github.com](https://github.com).
+2. Click **Settings** > **Pages** (in the left sidebar).
+3. Under **Build and deployment** > **Source**, select **GitHub Actions**.
+4. Push any commit or go to the **Actions** tab and trigger the **Deploy to GitHub Pages** workflow.
+5. Your site will be live at `https://<username>.github.io/<repository-name>/`!

@@ -1,334 +1,48 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Harvest &amp; Home — Fresh Organic Produce Boxes</title>
-  <meta name="description" content="Harvest & Home delivers fresh, organic yams, carrots, tomatoes, and potatoes straight from our fields to your door. No middlemen. No chemicals. Just real, honest food." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Lato:wght@400;700;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
-</head>
-<body>
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Remix Gospel Amplifiers TV | Where Faith Comes Alive</title>
+    <meta name="description" content="Premium Nigerian Christian movie and media streaming platform producing faith-based drama, spiritual warfare series, and gospel content." />
+    <meta property="og:title" content="Remix Gospel Amplifiers TV | Where Faith Comes Alive" />
+    <meta property="og:description" content="Premium Nigerian Christian movie and media streaming platform producing faith-based drama, spiritual warfare series, and gospel content." />
+    <script>
+      (function() {
+        try {
+          let customFetch = window.fetch;
+          Object.defineProperty(window, 'fetch', {
+            get() {
+              return customFetch;
+            },
+            set(fn) {
+              customFetch = fn;
+            },
+            configurable: true,
+            enumerable: true
+          });
+        } catch (e) {}
 
-  <!-- Decorative grain overlay for organic texture -->
-  <div class="grain" aria-hidden="true"></div>
-
-  <!-- ===== Header ===== -->
-  <header class="site-header" id="top">
-    <div class="header-inner">
-      <a class="brand" href="#top">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 48 48" width="34" height="34" fill="none">
-            <path d="M24 44C24 44 8 34 8 20C8 12 14 6 20 8C22 8.7 23.4 10.5 24 13C24.6 10.5 26 8.7 28 8C34 6 40 12 40 20C40 34 24 44 24 44Z" fill="var(--sage)"/>
-            <path d="M24 44V22" stroke="var(--cream)" stroke-width="1.5" stroke-linecap="round"/>
-          </svg>
-        </span>
-        <span class="brand-text">
-          <span class="brand-name">Harvest &amp; Home</span>
-          <span class="brand-tagline">Field to Front Door</span>
-        </span>
-      </a>
-
-      <nav class="main-nav" aria-label="Primary">
-        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">
-          <span></span><span></span><span></span>
-          <span class="sr-only">Menu</span>
-        </button>
-        <ul id="navList">
-          <li><a href="#top">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#produce">Our Produce</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-
-      <a href="#produce" class="btn btn-primary btn-small header-cta">Order Now</a>
-    </div>
-  </header>
-
-  <main>
-    <!-- ===== Hero Section ===== -->
-    <section class="hero">
-      <div class="hero-media" aria-hidden="true">
-        <svg viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" class="hero-svg">
-          <defs>
-            <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#F5DFAE"/>
-              <stop offset="55%" stop-color="#F0C879"/>
-              <stop offset="100%" stop-color="#E9A24B"/>
-            </linearGradient>
-            <linearGradient id="hillFar" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#6C9169"/>
-              <stop offset="100%" stop-color="#547A54"/>
-            </linearGradient>
-            <linearGradient id="hillNear" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#4A7C59"/>
-              <stop offset="100%" stop-color="#365F42"/>
-            </linearGradient>
-          </defs>
-          <rect width="1600" height="1000" fill="url(#skyGrad)"/>
-          <circle cx="1260" cy="230" r="150" fill="#FBEFC9" opacity="0.85"/>
-          <path d="M0,520 C220,460 420,560 640,500 C900,430 1150,540 1600,470 L1600,650 L0,650 Z" fill="url(#hillFar)" opacity="0.75"/>
-          <path d="M0,650 C260,580 520,680 800,610 C1080,540 1340,660 1600,600 L1600,1000 L0,1000 Z" fill="url(#hillNear)"/>
-          <g opacity="0.5">
-            <path d="M120,900 L120,760" stroke="#3A5A34" stroke-width="6" stroke-linecap="round"/>
-            <path d="M220,900 L220,750" stroke="#3A5A34" stroke-width="6" stroke-linecap="round"/>
-            <path d="M320,900 L320,770" stroke="#3A5A34" stroke-width="6" stroke-linecap="round"/>
-            <path d="M420,900 L420,755" stroke="#3A5A34" stroke-width="6" stroke-linecap="round"/>
-          </g>
-        </svg>
-      </div>
-      <div class="hero-overlay"></div>
-
-      <div class="hero-content container">
-        <p class="eyebrow reveal">Small farm. Big flavor.</p>
-        <h1 class="reveal">From our soil to your table.</h1>
-        <p class="hero-copy reveal">
-          Fresh yams, carrots, tomatoes, and potatoes — harvested at peak ripeness and delivered
-          straight to your door. No middlemen. No chemicals. Just real, honest food.
-        </p>
-        <div class="hero-actions reveal">
-          <a href="#produce" class="btn btn-primary">Join the Harvest</a>
-          <a href="#about" class="btn btn-ghost">Our Story ↓</a>
-        </div>
-      </div>
-
-      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
-        <span></span>
-      </a>
-    </section>
-
-    <!-- ===== About Section ===== -->
-    <section class="about" id="about">
-      <div class="container about-grid">
-        <div class="about-visual reveal-scroll">
-          <div class="about-frame">
-            <svg viewBox="0 0 400 480" class="about-illustration">
-              <rect width="400" height="480" rx="18" fill="#EFE6CC"/>
-              <path d="M0,340 C90,300 160,370 240,330 C300,300 350,340 400,310 L400,480 L0,480 Z" fill="#4A7C59"/>
-              <path d="M0,380 C100,350 190,410 280,380 C330,360 370,390 400,370 L400,480 L0,480 Z" fill="#3A5F3F"/>
-              <circle cx="90" cy="130" r="46" fill="#E96A3A"/>
-              <circle cx="160" cy="110" r="30" fill="#F28C28"/>
-              <circle cx="230" cy="150" r="38" fill="#D9542C"/>
-              <ellipse cx="90" cy="80" rx="6" ry="16" fill="#4A7C59"/>
-              <ellipse cx="230" cy="108" rx="6" ry="16" fill="#4A7C59"/>
-              <path d="M40,260 Q60,190 100,240 Q120,190 150,250 Q170,200 200,255 Q230,205 260,250 Q290,210 320,255" stroke="#8B6B4A" stroke-width="10" fill="none" stroke-linecap="round" opacity="0.8"/>
-            </svg>
-          </div>
-          <span class="about-badge">100% Organic · Est. on 12 acres</span>
-        </div>
-
-        <div class="about-copy">
-          <p class="eyebrow reveal-scroll">Our Story</p>
-          <h2 class="reveal-scroll">Rooted in the Hollow, grown for your table</h2>
-          <p class="reveal-scroll">
-            Harvest &amp; Home began on twelve acres of family land tucked in a quiet river valley,
-            where three generations have worked the same soil without a drop of synthetic
-            fertilizer or pesticide. We believe good food starts with good ground — so we rotate
-            our crops, feed the earth with compost, and let the seasons set the pace.
-          </p>
-          <p class="reveal-scroll">
-            Every box we pack is picked within 48 hours of delivery, still carrying the warmth of
-            the field. We're not a big operation, and we like it that way — small enough to know
-            every row, big enough to feed your family all year round.
-          </p>
-          <ul class="about-points reveal-scroll">
-            <li><strong>Certified organic</strong> — no synthetic chemicals, ever.</li>
-            <li><strong>Hand-harvested</strong> — picked at peak ripeness, not shipped green.</li>
-            <li><strong>Direct to you</strong> — no distributors, no markups, no waste.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== Produce Section ===== -->
-    <section class="produce" id="produce">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow reveal-scroll">This Week's Harvest</p>
-          <h2 class="reveal-scroll">Four staples, grown with care</h2>
-          <p class="section-sub reveal-scroll">Build your own box from our core crops — available every week, rain or shine.</p>
-        </div>
-
-        <div class="produce-grid">
-          <article class="produce-card reveal-scroll">
-            <div class="produce-image produce-image--yam" aria-hidden="true">
-              <svg viewBox="0 0 200 160"><ellipse cx="100" cy="85" rx="72" ry="46" fill="#A9642F"/><ellipse cx="100" cy="85" rx="72" ry="46" fill="url(#g)" opacity="0.25"/><path d="M40,80 Q100,50 160,85" stroke="#7C4820" stroke-width="4" fill="none" opacity="0.5"/><path d="M50,100 Q100,120 150,98" stroke="#7C4820" stroke-width="4" fill="none" opacity="0.4"/></svg>
-            </div>
-            <div class="produce-body">
-              <div class="produce-title-row">
-                <h3>Yam</h3>
-                <span class="price">$4.50<span>/lb</span></span>
-              </div>
-              <p>Sweet, starchy, and versatile — perfect for roasting, boiling, frying, or mashing. A staple that brings comfort to any table.</p>
-              <button type="button" class="btn btn-add" data-product="Yam" data-price="4.50">Add to Box</button>
-            </div>
-          </article>
-
-          <article class="produce-card reveal-scroll">
-            <div class="produce-image produce-image--carrot" aria-hidden="true">
-              <svg viewBox="0 0 200 160"><path d="M100,20 L120,45 L80,45 Z" fill="#4A7C59"/><path d="M85,25 L105,50 L95,50 Z" fill="#3A5F3F"/><path d="M115,25 L100,50 L110,50 Z" fill="#3A5F3F"/><path d="M100,45 C140,55 150,110 110,150 C104,157 96,157 92,148 C60,105 65,55 100,45 Z" fill="#F28C28"/><path d="M100,55 L100,140" stroke="#D9720F" stroke-width="3" opacity="0.5"/></svg>
-            </div>
-            <div class="produce-body">
-              <div class="produce-title-row">
-                <h3>Carrots</h3>
-                <span class="price">$3.25<span>/lb</span></span>
-              </div>
-              <p>Crunchy, sweet, and packed with color. Enjoy them raw, roasted, or in soups and stews.</p>
-              <button type="button" class="btn btn-add" data-product="Carrots" data-price="3.25">Add to Box</button>
-            </div>
-          </article>
-
-          <article class="produce-card reveal-scroll">
-            <div class="produce-image produce-image--tomato" aria-hidden="true">
-              <svg viewBox="0 0 200 160"><path d="M100,45 Q90,30 100,25 Q110,30 100,45" fill="#4A7C59"/><path d="M85,40 Q75,30 82,22 Q92,28 90,42" fill="#4A7C59"/><path d="M115,40 Q125,30 118,22 Q108,28 110,42" fill="#4A7C59"/><circle cx="100" cy="95" r="55" fill="#D9432E"/><circle cx="80" cy="75" r="14" fill="#EC6B52" opacity="0.6"/></svg>
-            </div>
-            <div class="produce-body">
-              <div class="produce-title-row">
-                <h3>Tomatoes</h3>
-                <span class="price">$3.90<span>/lb</span></span>
-              </div>
-              <p>Sun-ripened and bursting with flavor. Ideal for sauces, salads, and sandwiches.</p>
-              <button type="button" class="btn btn-add" data-product="Tomatoes" data-price="3.90">Add to Box</button>
-            </div>
-          </article>
-
-          <article class="produce-card reveal-scroll">
-            <div class="produce-image produce-image--potato" aria-hidden="true">
-              <svg viewBox="0 0 200 160"><ellipse cx="100" cy="85" rx="60" ry="42" fill="#C39A5F"/><circle cx="75" cy="70" r="4" fill="#8B6B4A"/><circle cx="120" cy="95" r="4" fill="#8B6B4A"/><circle cx="95" cy="105" r="3" fill="#8B6B4A"/><circle cx="130" cy="65" r="3" fill="#8B6B4A"/></svg>
-            </div>
-            <div class="produce-body">
-              <div class="produce-title-row">
-                <h3>Potatoes</h3>
-                <span class="price">$2.75<span>/lb</span></span>
-              </div>
-              <p>Creamy, earthy, and satisfying. Whether you're mashing, roasting, or frying — they always deliver.</p>
-              <button type="button" class="btn btn-add" data-product="Potatoes" data-price="2.75">Add to Box</button>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== Testimonials Section ===== -->
-    <section class="testimonials">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow reveal-scroll">Neighbors &amp; Customers</p>
-          <h2 class="reveal-scroll">Trusted by tables across the valley</h2>
-        </div>
-        <div class="testimonial-grid">
-          <blockquote class="testimonial-card reveal-scroll">
-            <p>"The carrots taste like carrots actually should. My kids ask for them raw as a snack now — that never happened before Harvest &amp; Home."</p>
-            <footer>— Maren O., subscriber since 2023</footer>
-          </blockquote>
-          <blockquote class="testimonial-card reveal-scroll">
-            <p>"Every box feels like it was packed by someone who cares. The tomatoes alone are worth it, but the whole thing shows up looking like it just left the ground."</p>
-            <footer>— Devon P., weekly box customer</footer>
-          </blockquote>
-          <blockquote class="testimonial-card reveal-scroll">
-            <p>"We switched our whole family's produce to Harvest &amp; Home and haven't looked back. Knowing exactly where our food comes from matters to us."</p>
-            <footer>— The Alvarez Family</footer>
-          </blockquote>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== Newsletter / CTA band ===== -->
-    <section class="cta-band" id="contact">
-      <div class="container cta-inner">
-        <div class="cta-copy">
-          <h2>Get the harvest calendar in your inbox</h2>
-          <p>Seasonal drops, new produce, and first dibs on limited harvests — no spam, just soil.</p>
-        </div>
-        <form
-          name="newsletter"
-          method="POST"
-          data-netlify="true"
-          netlify-honeypot="bot-field"
-          class="newsletter-form"
-          id="newsletterForm"
-        >
-          <input type="hidden" name="form-name" value="newsletter" />
-          <p class="hp-field">
-            <label>Don't fill this out: <input name="bot-field" /></label>
-          </p>
-          <label class="sr-only" for="newsletterEmail">Email address</label>
-          <input type="email" id="newsletterEmail" name="email" placeholder="you@example.com" required />
-          <button type="submit" class="btn btn-primary">Sign Up</button>
-        </form>
-        <p class="form-status" id="newsletterStatus" role="status" aria-live="polite"></p>
-      </div>
-    </section>
-  </main>
-
-  <!-- ===== Footer ===== -->
-  <footer class="site-footer">
-    <div class="container footer-grid">
-      <div class="footer-col footer-brand">
-        <span class="brand-name">Harvest &amp; Home</span>
-        <p>A small organic farm growing honest food for tables near and far.</p>
-      </div>
-
-      <div class="footer-col">
-        <h3>Visit &amp; Contact</h3>
-        <address>
-          412 Hollow Creek Road<br />
-          Willow Ridge, VA 24401
-        </address>
-        <p><a href="mailto:hello@harvestandhome.farm">hello@harvestandhome.farm</a></p>
-        <p><a href="tel:+15405550142">(540) 555-0142</a></p>
-      </div>
-
-      <div class="footer-col">
-        <h3>Explore</h3>
-        <ul class="footer-links">
-          <li><a href="#top">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#produce">Our Produce</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-col">
-        <h3>Follow the Field</h3>
-        <ul class="social-links">
-          <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-          <li><a href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a></li>
-          <li><a href="https://tiktok.com" target="_blank" rel="noopener noreferrer">TikTok</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <p>&copy; <span id="year"></span> Harvest &amp; Home Farm. All rights reserved.</p>
-    </div>
-  </footer>
-
-  <!-- ===== Cart Drawer ===== -->
-  <div class="cart-drawer" id="cartDrawer" aria-hidden="true">
-    <div class="cart-drawer-inner">
-      <div class="cart-header">
-        <h3>Your Box</h3>
-        <button type="button" class="cart-close" id="cartClose" aria-label="Close cart">&times;</button>
-      </div>
-      <ul class="cart-items" id="cartItems">
-        <li class="cart-empty" id="cartEmpty">Your box is empty — add some produce!</li>
-      </ul>
-      <div class="cart-footer">
-        <div class="cart-total-row">
-          <span>Total</span>
-          <span id="cartTotal">$0.00</span>
-        </div>
-        <button type="button" class="btn btn-primary btn-full" id="checkoutBtn">Checkout</button>
-      </div>
-    </div>
-  </div>
-  <button type="button" class="cart-fab" id="cartFab" aria-label="Open your box">
-    🧺 <span class="cart-count" id="cartCount">0</span>
-  </button>
-
-  <script src="script.js"></script>
-</body>
+        // Fallback for GitHub Pages if repo is served directly from root without a build step
+        if (window.location.hostname.endsWith('github.io') && !window.location.pathname.includes('/docs')) {
+          window.addEventListener('DOMContentLoaded', function() {
+            var devScript = document.querySelector('script[src*="main.tsx"]');
+            if (devScript) {
+              var path = window.location.pathname.endsWith('/') ? window.location.pathname : window.location.pathname + '/';
+              window.location.replace(path + 'docs/' + window.location.search + window.location.hash);
+            }
+          });
+        }
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <script type="module" crossorigin src="./assets/index-Db0PIgqm.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CreAFcIc.css">
+  </head>
+  <body class="bg-[#0D0D0D] text-[#FAF8F3] antialiased selection:bg-[#D4AF37] selection:text-[#0D0D0D]">
+    <div id="root"></div>
+  </body>
 </html>
+
